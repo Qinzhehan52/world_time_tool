@@ -43,7 +43,7 @@
 ###这一步设置
 1.  克隆仓库：
     ```bash
-    git clone https://github.com/yourusername/world-time-tool.git
+    git clone https://github.com/Qinzhehan52/world_time_tool.git
     cd world_time_tool
     ```
 2.  安装依赖：

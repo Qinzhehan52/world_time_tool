@@ -42,7 +42,7 @@ A powerful and user-friendly Chrome extension for developers and professionals t
 ### Setup
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/yourusername/world-time-tool.git
+    git clone https://github.com/Qinzhehan52/world_time_tool.git
     cd world_time_tool
     ```
 2.  Install dependencies:
