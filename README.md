@@ -1,5 +1,7 @@
 # World Time Converter Chrome Extension
 
+[中文文档](README_zh-CN.md)
+
 A powerful and user-friendly Chrome extension for developers and professionals to convert timestamps and world times across different timezones instantly.
 
 
