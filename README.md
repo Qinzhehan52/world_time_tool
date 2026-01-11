@@ -72,3 +72,7 @@ This will generate a `dist` folder containing the compiled extension.
 
 ## 📄 License
 MIT
+
+## 🤖 AI Acknowledgement
+This project was developed with the assistance of [Trae](https://www.trae.ai), an AI-powered IDE.
+

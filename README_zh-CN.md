@@ -73,3 +73,7 @@ npm run build
 
 ## 📄 许可证
 MIT
+
+## 🤖 AI 致谢
+本项目由 AI 驱动的 IDE [Trae](https://www.trae.ai) 辅助开发完成。
+
