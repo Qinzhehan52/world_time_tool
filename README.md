@@ -2,7 +2,6 @@
 
 A powerful and user-friendly Chrome extension for developers and professionals to convert timestamps and world times across different timezones instantly.
 
-![World Time Converter Screenshot](https://images.unsplash.com/photo-1501139083538-0139583c61dd?q=80&w=2070&auto=format&fit=crop)
 
 ## ✨ Key Features
 

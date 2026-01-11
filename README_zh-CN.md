@@ -1,8 +1,8 @@
 # 世界时间转换器 Chrome 扩展 (World Time Converter)
 
-这是一个强大且易用的 Chrome 扩展，专为开发者和专业人士设计，用于在不同时区之间快速转换时间戳和世界时间。
+[English Documentation](README.md)
 
-![World Time Converter Screenshot](https://images.unsplash.com/photo-1501139083538-0139583c61dd?q=80&w=2070&auto=format&fit=crop)
+这是一个强大且易用的 Chrome 扩展，专为开发者和专业人士设计，用于在不同时区之间快速转换时间戳和世界时间。
 
 ## ✨ 核心功能
 
