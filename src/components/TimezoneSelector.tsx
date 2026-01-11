@@ -77,19 +77,34 @@ export const TimezoneSelector: React.FC<TimezoneSelectorProps> = ({
       }
     };
     
-    // Also close on window resize or scroll to avoid floating position issues
-    const handleScrollOrResize = () => {
+    // Close on resize
+    const handleResize = () => {
         if (open) setOpen(false);
     };
 
+    // Close on scroll ONLY if it's not scrolling within the dropdown
+    const handleScroll = (event: Event) => {
+        if (!open) return;
+        
+        const dropdownElement = document.getElementById('timezone-selector-dropdown');
+        const target = event.target as Node;
+        
+        // If the scroll event happened inside the dropdown, ignore it
+        if (dropdownElement && target && (target === dropdownElement || dropdownElement.contains(target))) {
+            return;
+        }
+        
+        setOpen(false);
+    };
+
     document.addEventListener("mousedown", handleClickOutside);
-    window.addEventListener("resize", handleScrollOrResize);
-    window.addEventListener("scroll", handleScrollOrResize, true); // Capture phase for scrolling elements
+    window.addEventListener("resize", handleResize);
+    window.addEventListener("scroll", handleScroll, true); // Capture phase for scrolling elements
 
     return () => {
         document.removeEventListener("mousedown", handleClickOutside);
-        window.removeEventListener("resize", handleScrollOrResize);
-        window.removeEventListener("scroll", handleScrollOrResize, true);
+        window.removeEventListener("resize", handleResize);
+        window.removeEventListener("scroll", handleScroll, true);
     };
   }, [open]);
 
