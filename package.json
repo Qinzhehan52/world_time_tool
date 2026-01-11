@@ -1,7 +1,7 @@
 {
   "name": "world-time-converter",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A powerful Chrome extension to convert timestamps and world times across different timezones instantly.",
   "author": "",
   "license": "MIT",
